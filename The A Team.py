@@ -23,4 +23,11 @@ def print_original(original_lines):
     print("-"*30)
 
     for line in original_lines:
-        print(original_lines, end="")
+        print(line, end="")
+
+# Main Program
+# Read original file
+original_lines = read_file("ateam_Original.txt")
+
+# Print original text
+print_original(original_lines)
