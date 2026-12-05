@@ -11,8 +11,16 @@ import random
 
 # Function to read text file into a list
 def read_file(filename):
-    with open(filename, "r") as file:
-        lines = file.readlines()
+    with open(filename, "r") as original_file:
+        original_lines = original_file.readlines()
 
-    return lines
+    return original_lines
 
+# Function to print original text
+def print_original(original_lines):
+    print("-"*30)
+    print("Original Text")
+    print("-"*30)
+
+    for line in original_lines:
+        print(original_lines, end="")
