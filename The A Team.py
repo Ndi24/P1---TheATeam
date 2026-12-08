@@ -36,7 +36,7 @@ def alter_text(lines):
         if index == removed_line:
             altered_lines.append("")
         else:
-            line = lines[index]
+            line = lines[index].rstrip("\n")
 
             # Finding out length of line to decide if to make uppercase
             # or lowercase
@@ -58,7 +58,7 @@ def print_altered(altered_lines):
     print("-"*30)
 
     for line in altered_lines:
-            print(line, end="")
+            print(line)
 
 # Function to save altered lined to a new text file
 def save_file(filename, altered_lines):
